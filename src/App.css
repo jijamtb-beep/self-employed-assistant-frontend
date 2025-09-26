@@ -1,0 +1,56 @@
+/* Убираем старые стили, так как теперь всем управляет theme.js через CssBaseline */
+/* Оставляем только то, что MUI не стилизует по умолчанию, например, сам FullCalendar */
+
+/* --- Стили для FullCalendar --- */
+
+/* Общий контейнер календаря */
+.fc {
+  border: none !important;
+  background-color: transparent !important;
+}
+
+/* Кнопки навигации (Prev, Next, Today) */
+.fc .fc-button {
+  background-color: #1E4A7D !important; /* Вторичный синий */
+  color: #F0F4F8 !important; /* Основной текст */
+  border: none !important;
+  border-radius: 12px !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Активная кнопка и кнопки при наведении */
+.fc .fc-button-primary:hover {
+  background-color: #2b67b2 !important;
+}
+
+.fc .fc-button-primary:not(:disabled).fc-button-active,
+.fc .fc-button-primary:not(:disabled):active {
+  background-color: #ADC6FF !important; /* Primary.main из темы */
+  color: #0A1929 !important; /* Background.paper из темы */
+}
+
+/* Заголовок (название месяца) */
+.fc .fc-toolbar-title {
+  color: #F0F4F8; /* text.primary */
+  font-size: 1.5rem !important;
+}
+
+/* Заголовки дней недели (Пн, Вт...) */
+.fc .fc-col-header-cell-cushion {
+  color: #BCCCDC; /* text.secondary */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Номера дней в сетке */
+.fc .fc-daygrid-day-number {
+  color: #F0F4F8; /* text.primary */
+  text-decoration: none;
+}
+
+/* Выделение сегодняшнего дня */
+.fc .fc-day-today {
+  background-color: rgba(173, 198, 255, 0.08) !important;
+}
